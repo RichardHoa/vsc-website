@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{pageTitle}}</title>
+  <meta name="description" content="{{description}}">
+  {{{robots}}}
+  <link rel="canonical" href="{{canonical}}">
+  <meta property="og:type" content="{{ogType}}">
+  <meta property="og:site_name" content="{{siteName}}">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{canonical}}">
+  <meta property="og:image" content="{{ogImage}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/images/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/noto-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/noto-serif-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <script src="/assets/js/gallery.js" type="module"></script>
+  <script type="application/ld+json">{{{jsonLd}}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Tới nội dung chính</a>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__logo" href="/"><img src="/assets/images/logo.webp" width="720" height="252" alt="{{siteName}}, {{organization}}"></a>
+      <nav class="site-nav" aria-label="Điều hướng chính">{{{nav}}}</nav>
+    </div>
+  </header>
+  <main id="main">
+{{{content}}}
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <p class="site-footer__name">{{siteName}}</p>
+        <p>{{organization}}</p>
+      </div>
+      <address class="site-footer__contact">
+        <span>{{address}}</span>
+        <a href="tel:{{phoneHref}}">{{phone}}</a>
+        <a href="mailto:{{email}}">{{email}}</a>
+        <a href="{{facebook}}" rel="noopener">Facebook</a>
+      </address>
+    </div>
+  </footer>
+</body>
+</html>

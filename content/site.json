@@ -1,0 +1,17 @@
+{
+  "url": "",
+  "name": "Trung tâm Nghiên cứu Việt Nam",
+  "organization": "Đại học Fulbright Việt Nam",
+  "alternateName": "Vietnam Studies Center (VSC)",
+  "description": "Trung tâm Nghiên cứu Việt Nam (Vietnam Studies Center – VSC), Đại học Fulbright Việt Nam: sự kiện, nghiên cứu, văn hóa và tin tức.",
+  "email": "vsc@fulbright.edu.vn",
+  "phone": "(+84) 28 7303 2255",
+  "address": "Văn phòng Khoa, Tầng 2, 105 Tôn Dật Tiên, Phường Tân Phú, Quận 7, TP Hồ Chí Minh",
+  "facebook": "https://www.facebook.com/trungtamnghiencuuvietnam",
+  "topics": [
+    { "slug": "su-kien", "name": "Sự kiện", "description": "Hội thảo, tọa đàm, workshop và các sự kiện của Trung tâm Nghiên cứu Việt Nam." },
+    { "slug": "nghien-cuu", "name": "Nghiên cứu", "description": "Công trình, ấn phẩm và hoạt động nghiên cứu về Việt Nam." },
+    { "slug": "van-hoa", "name": "Văn hóa", "description": "Bài viết về văn hóa, lịch sử, văn học và nghệ thuật Việt Nam." },
+    { "slug": "tin-tuc", "name": "Tin tức", "description": "Tin tức và thông báo từ Trung tâm Nghiên cứu Việt Nam." }
+  ]
+}
